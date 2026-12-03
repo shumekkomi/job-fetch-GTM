@@ -213,11 +213,12 @@ companies:
     status: active
 
   - name: "Iterable"
-    ats: greenhouse
+    ats: ashby
     slug: "iterable"
-    careers_url: "https://iterable.com/careers/"
+    careers_url: "https://jobs.ashbyhq.com/iterable"
     tier: 1
     status: active
+    # 3 Dec 2026: moved from Greenhouse (board now 404) to Ashby.
 
   - name: "Bloomreach"
     ats: greenhouse
@@ -244,11 +245,12 @@ companies:
     status: active
 
   - name: "Amplitude"
-    ats: greenhouse
+    ats: ashby
     slug: "amplitude"
-    careers_url: "https://amplitude.com/careers"
+    careers_url: "https://jobs.ashbyhq.com/amplitude"
     tier: 1
     status: active
+    # 3 Dec 2026: moved from Greenhouse (board now 404) to Ashby.
 
   - name: "Contentful"
     ats: greenhouse
@@ -341,12 +343,12 @@ companies:
     # 20 Sep 2026: not on GH/Ashby/Lever. No JSON-LD on careers page.
 
   - name: "Optimizely"
-    ats: greenhouse
-    slug: ""
-    careers_url: "https://www.optimizely.com/careers/"
+    ats: smartrecruiters
+    slug: "optimizely"
+    careers_url: "https://careers.smartrecruiters.com/Optimizely"
     tier: 2
-    status: unsupported
-    # Uses Jobvite (probably). GH board empty. No public API found.
+    status: active
+    # 3 Dec 2026: found on SmartRecruiters (42 jobs, 6 in London).
 
   - name: "Dynamic Yield"
     ats: greenhouse
